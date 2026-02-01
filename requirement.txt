@@ -1,0 +1,6 @@
+- Python  
+- TensorFlow / Keras  
+- Flask  
+- OpenCV  
+- NumPy  
+- HTML, CSS  
